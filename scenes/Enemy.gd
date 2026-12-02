@@ -1,3 +1,5 @@
+class_name Enemy
+
 extends CharacterBody2D
 
 const SPEED = 80.0
