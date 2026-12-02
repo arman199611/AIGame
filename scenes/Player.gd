@@ -43,7 +43,7 @@ func _physics_process(delta: float) -> void:
     if velocity.y > 1000:
         velocity.y = 1000
     
-    velocity = move_and_slide()
+    move_and_slide()
     
     if position.y > 1000:
         _die()
