@@ -29,35 +29,3 @@ window/stretch/aspect="expand"
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-
-[input]
-
-ui_left = {
-    "deadzone": 0.5,
-    "events": [
-        InputEventKey,
-        InputEventKey
-    ]
-}
-ui_left/events/0/keycode = 323023144
-ui_left/events/1/device = 0
-ui_left/events/1/keycode = 123
-
-ui_right = {
-    "deadzone": 0.5,
-    "events": [
-        InputEventKey,
-        InputEventKey
-    ]
-}
-ui_right/events/0/keycode = 323023150
-ui_right/events/1/device = 0
-ui_right/events/1/keycode = 124
-
-ui_up = {
-    "deadzone": 0.5,
-    "events": [
-        InputEventKey
-    ]
-}
-ui_up/events/0/keycode = 323023136
