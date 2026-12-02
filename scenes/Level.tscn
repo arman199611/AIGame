@@ -1,0 +1,77 @@
+[gd_scene load_steps=6 format=3 uid="dddddddd-dddd-dddd-dddd-dddddddddddd"]
+
+[ext_resource path="res://scenes/Player.tscn" type="PackedScene" id=1]
+[ext_resource path="res://scenes/Enemy.tscn" type="PackedScene" id=2]
+[ext_resource path="res://scenes/Coin.tscn" type="PackedScene" id=3]
+
+[node name="Level" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(400, 300)
+current = true
+limit_left = -100
+limit_right = 1200
+limit_top = -100
+limit_bottom = 800
+
+[node name="Player" parent="." instance=ExtResource("1")]
+position = Vector2(100, 200)
+
+[node name="CoinUI" type="Label" parent="."]
+position = Vector2(20, 20)
+text = "Coins: 0/0"
+custom_fonts/font = Font()
+
+[node name="MessageLabel" type="Label" parent="."]
+position = Vector2(300, 200)
+text = ""
+custom_fonts/font = Font()
+align = 2
+valign = 1
+modulate = Color(1, 0.5, 0.5, 1)
+visible = false
+
+[node name="TileMap" type="TileMap" parent="."]
+
+[node name="Platform1" type="StaticBody2D" parent="TileMap"]
+position = Vector2(400, 400)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform1"]
+shape = RectangleShape2D()
+size = Vector2(200, 20)
+
+[node name="Platform2" type="StaticBody2D" parent="TileMap"]
+position = Vector2(700, 300)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform2"]
+shape = RectangleShape2D()
+size = Vector2(200, 20)
+
+[node name="Platform3" type="StaticBody2D" parent="TileMap"]
+position = Vector2(200, 300)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Platform3"]
+shape = RectangleShape2D()
+size = Vector2(200, 20)
+
+[node name="Ground" type="StaticBody2D" parent="TileMap"]
+position = Vector2(400, 500)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground"]
+shape = RectangleShape2D()
+size = Vector2(800, 40)
+
+[node name="Enemy1" parent="." instance=ExtResource("2")]
+position = Vector2(500, 450)
+
+[node name="Coin1" parent="." instance=ExtResource("3")]
+position = Vector2(400, 380)
+
+[node name="Coin2" parent="." instance=ExtResource("3")]
+position = Vector2(700, 280)
+
+[node name="Coin3" parent="." instance=ExtResource("3")]
+position = Vector2(200, 280)
+
+[connection signal="coin_collected" from="Player" to="." method="_on_coin_collected"]
+[connection signal="player_died" from="Player" to="." method="_on_player_died"]
