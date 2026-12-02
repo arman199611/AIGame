@@ -23,10 +23,10 @@ func _physics_process(delta: float) -> void:
 	
 	var input_direction = Input.get_axis("ui_left", "ui_right")
 	if input_direction != 0:
-		velocity.x = lerp(velocity.x, input_direction * SPEED, 0.2)
+		velocity.x = input_direction * SPEED
 		sprite.flip_h = input_direction < 0
 	else:
-		velocity.x = lerp(velocity.x, 0.0, 0.2)
+		velocity.x = move_toward(velocity.x, 0.0, SPEED * delta * 5.0)
 	
 	if Input.is_action_just_pressed("ui_up"):
 		if is_on_ground:
