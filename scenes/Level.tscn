@@ -19,6 +19,10 @@ size = Vector2(800, 40)
 
 [node name="Level" type="Node2D"]
 
+[node name="Background" type="ColorRect" parent="."]
+color = Color(0, 0.8, 0, 1)
+size = Vector2(2000, 1500)
+
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(400, 300)
 current = true
@@ -48,6 +52,7 @@ position = Vector2(400, 400)
 [node name="Sprite2D" type="Sprite2D" parent="Platform1"]
 texture = ExtResource("4")
 stretched_enabled = true
+modulate = Color(1, 0, 0, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platform1"]
 shape = SubResource("1")
@@ -58,6 +63,7 @@ position = Vector2(700, 300)
 [node name="Sprite2D" type="Sprite2D" parent="Platform2"]
 texture = ExtResource("4")
 stretched_enabled = true
+modulate = Color(1, 0, 0, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platform2"]
 shape = SubResource("2")
@@ -68,6 +74,7 @@ position = Vector2(200, 300)
 [node name="Sprite2D" type="Sprite2D" parent="Platform3"]
 texture = ExtResource("4")
 stretched_enabled = true
+modulate = Color(1, 0, 0, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Platform3"]
 shape = SubResource("3")
@@ -78,6 +85,7 @@ position = Vector2(400, 500)
 [node name="Sprite2D" type="Sprite2D" parent="Ground"]
 texture = ExtResource("4")
 stretched_enabled = true
+modulate = Color(1, 0, 0, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Ground"]
 shape = SubResource("4")

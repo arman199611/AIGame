@@ -31,7 +31,7 @@ func _physics_process(delta: float) -> void:
 	var wall_query = PhysicsRayQueryParameters2D.create(wall_start, wall_end)
 	var wall_result = space_state.intersect_ray(wall_query)
 	
-	if wall_result.has_collider():
+	if wall_result.has("collider"):
 		direction *= -1
 		sprite.flip_h = direction < 0
 	
