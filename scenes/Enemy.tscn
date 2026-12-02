@@ -16,7 +16,7 @@ position = Vector2(300, 100)
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
 texture = ExtResource("2")
-frame = Vector2(16, 16)
+scale = Vector2(2, 2)
 modulate = Color(1, 0.2, 0.2, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
