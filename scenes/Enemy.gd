@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 const SPEED = 80.0
-var GRAVITY = ProjectSettings.get_setting("physics/2d/default_gravity").to_float()
+var GRAVITY = ProjectSettings.get_setting("physics/2d/default_gravity")
 
 var direction = 1.0
 var start_position: Vector2

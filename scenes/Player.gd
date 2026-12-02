@@ -2,7 +2,7 @@ extends CharacterBody2D
 
 const SPEED = 300.0
 const JUMP_VELOCITY = -450.0
-var GRAVITY = ProjectSettings.get_setting("physics/2d/default_gravity").to_float()
+var GRAVITY = ProjectSettings.get_setting("physics/2d/default_gravity")
 
 var is_on_ground = false
 var can_double_jump = true
