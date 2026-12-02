@@ -11,7 +11,6 @@ config_version=5
 [application]
 
 config/name="AiGame"
-run/main_scene="res://scenes/Level.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 config/main_scene="res://scenes/Main.tscn"
