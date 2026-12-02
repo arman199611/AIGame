@@ -4,6 +4,7 @@
 [ext_resource path="res://scenes/Enemy.tscn" type="PackedScene" id=2]
 [ext_resource path="res://scenes/Coin.tscn" type="PackedScene" id=3]
 [ext_resource path="res://icon.svg" type="Texture2D" id=4]
+[ext_resource path="res://img/bg.jpg" type="Texture2D" id=5]
 
 [sub_resource type="RectangleShape2D" id=1]
 size = Vector2(200, 20)
@@ -19,9 +20,9 @@ size = Vector2(800, 40)
 
 [node name="Level" type="Node2D"]
 
-[node name="Background" type="ColorRect" parent="."]
-color = Color(0, 0.8, 0, 1)
-size = Vector2(2000, 1500)
+[node name="Background" type="Sprite2D" parent="."]
+texture = ExtResource("5")
+stretched_enabled = true
 
 [node name="Camera2D" type="Camera2D" parent="."]
 position = Vector2(400, 300)
