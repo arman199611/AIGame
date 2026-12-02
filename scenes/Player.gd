@@ -19,7 +19,6 @@ func _physics_process(delta: float) -> void:
         has_double_jumped = false
         can_double_jump = true
     
-    var velocity = velocity
     velocity.y += GRAVITY * delta
     
     var input_direction = Input.get_axis("ui_left", "ui_right")
