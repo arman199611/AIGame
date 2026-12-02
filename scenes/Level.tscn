@@ -32,12 +32,10 @@ position = Vector2(100, 200)
 [node name="CoinUI" type="Label" parent="."]
 position = Vector2(20, 20)
 text = "Coins: 0/0"
-custom_fonts/font = Font()
 
 [node name="MessageLabel" type="Label" parent="."]
 position = Vector2(300, 200)
 text = ""
-custom_fonts/font = Font()
 align = 2
 valign = 1
 modulate = Color(1, 0.5, 0.5, 1)
