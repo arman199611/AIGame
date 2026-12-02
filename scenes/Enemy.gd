@@ -13,7 +13,6 @@ func _ready() -> void:
     start_position = position
 
 func _physics_process(delta: float) -> void:
-    var velocity = velocity
     velocity.y += GRAVITY * delta
     velocity.x = direction * SPEED
     
@@ -36,7 +35,7 @@ func _physics_process(delta: float) -> void:
         direction *= -1
         sprite.flip_h = direction < 0
     
-    velocity = move_and_slide()
+    move_and_slide()
 
 func _die() -> void:
     emit_signal("enemy_died")
